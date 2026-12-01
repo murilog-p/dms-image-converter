@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Rectangle {
     id: root
@@ -33,7 +34,7 @@ Rectangle {
         anchors { fill: parent; leftMargin: 12; rightMargin: 12 }
         spacing: 12
 
-        DankIcon {
+        DIcon {
             name: root.iconName
             size: Theme.fontSizeSmall
             color: root.selected ? Theme.primary : root.iconColor
@@ -48,7 +49,7 @@ Rectangle {
             elide: Text.ElideRight
         }
 
-        DankIcon {
+        DIcon {
             name: "check"
             size: Theme.fontSizeSmall
             color: Theme.primary

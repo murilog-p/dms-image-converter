@@ -4,6 +4,7 @@ import QtQuick.Controls
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -85,10 +86,10 @@ PluginComponent {
 
     horizontalBarPill: RowLayout {
         spacing: 4
-        DankIcon { name: "vr180_create2d"; size: Theme.fontSizeLarge; color: Theme.surfaceText }
+        DIcon { name: "vr180_create2d"; size: Theme.fontSizeLarge; color: Theme.surfaceText }
     }
 
-    verticalBarPill: DankIcon {
+    verticalBarPill: DIcon {
         name: "vr180_create2d"; size: Theme.fontSizeLarge; color: Theme.surfaceText
     }
 
@@ -109,7 +110,7 @@ PluginComponent {
                     anchors.centerIn: parent
                     spacing: 8
 
-                    DankIcon {
+                    DIcon {
                         name: root.converting ? "autorenew" : "swap_horiz"
                         size: Theme.fontSizeMedium
                         color: Theme.primaryText
@@ -144,7 +145,7 @@ PluginComponent {
                 spacing: 8
                 visible: root.statusText !== ""
 
-                DankIcon {
+                DIcon {
                     name: root.success ? "check_circle" : (root.hasError ? "error" : "info")
                     size: Theme.fontSizeSmall
                     color: root.success ? Theme.success : (root.hasError ? Theme.error : Theme.surfaceVariantText)
@@ -216,7 +217,7 @@ PluginComponent {
                             color: root.checkingClipboard ? Qt.alpha(Theme.primary, 0.15) : "transparent"
                             Behavior on color { ColorAnimation { duration: Theme.shortDuration } }
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: root.checkingClipboard ? "hourglass_empty" : "content_paste"
                                 size: Theme.fontSizeSmall
@@ -313,7 +314,7 @@ PluginComponent {
                     RowLayout {
                         Layout.fillWidth: true
                         visible: root.outputFormat === "jpg" || root.outputFormat === "webp"
-                        DankIcon { name: "tune"; size: Theme.fontSizeSmall; color: Theme.surfaceVariantText }
+                        DIcon { name: "tune"; size: Theme.fontSizeSmall; color: Theme.surfaceVariantText }
 
                         StyledText {
                             Layout.fillWidth: true
@@ -360,7 +361,7 @@ PluginComponent {
                     RowLayout {
                         Layout.fillWidth: true
                         visible: root.inputExt == "pdf"
-                        DankIcon { name: "tune"; size: Theme.fontSizeSmall; color: Theme.surfaceVariantText }
+                        DIcon { name: "tune"; size: Theme.fontSizeSmall; color: Theme.surfaceVariantText }
 
                         StyledText {
                             Layout.fillWidth: true
@@ -417,7 +418,7 @@ PluginComponent {
                     anchors { fill: parent; leftMargin: 12; rightMargin: 12 }
                     spacing: 8
 
-                    DankIcon { name: "folder"; size: Theme.fontSizeSmall; color: Theme.surfaceVariantText }
+                    DIcon { name: "folder"; size: Theme.fontSizeSmall; color: Theme.surfaceVariantText }
 
                     TextField {
                         Layout.fillWidth: true
